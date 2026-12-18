@@ -1,0 +1,60 @@
+"""Provider-independent Khmer Text-to-Speech services and segment audio manager."""
+
+from services.tts.base import (
+    DEFAULT_TTS_BATCH_SIZE,
+    DEFAULT_TTS_CONCURRENT_REQUESTS,
+    DEFAULT_TTS_INTERMEDIATE_CHANNELS,
+    DEFAULT_TTS_MAX_FIT_SPEED,
+    DEFAULT_TTS_MAX_WORKERS,
+    DEFAULT_TTS_MIN_SPEED,
+    DEFAULT_TTS_SAMPLE_RATE,
+    KhmerVoiceSpec,
+    TTSProvider,
+    TTSProviderCapabilities,
+    TTSProviderConfig,
+    TTSRawAudio,
+    TTSRequest,
+    UnsupportedKhmerVoiceError,
+)
+from services.tts.cache import TTSAudioCache, build_tts_cache_key
+from services.tts.manager import SegmentAudioManager
+from services.tts.providers import (
+    TTS_PROVIDER_REGISTRY,
+    VERIFIED_EDGE_KHMER_VOICES,
+    VERIFIED_GEMINI_KHMER_VOICES,
+    EdgeKhmerTTSProvider,
+    GeminiKhmerTTSProvider,
+    create_tts_provider,
+    register_tts_provider,
+    resolve_tts_provider_id,
+    verify_live_edge_khmer_voices,
+)
+
+__all__ = [
+    "DEFAULT_TTS_BATCH_SIZE",
+    "DEFAULT_TTS_CONCURRENT_REQUESTS",
+    "DEFAULT_TTS_INTERMEDIATE_CHANNELS",
+    "DEFAULT_TTS_MAX_FIT_SPEED",
+    "DEFAULT_TTS_MAX_WORKERS",
+    "DEFAULT_TTS_MIN_SPEED",
+    "DEFAULT_TTS_SAMPLE_RATE",
+    "EdgeKhmerTTSProvider",
+    "GeminiKhmerTTSProvider",
+    "KhmerVoiceSpec",
+    "SegmentAudioManager",
+    "TTSAudioCache",
+    "TTSProvider",
+    "TTSProviderCapabilities",
+    "TTSProviderConfig",
+    "TTSRawAudio",
+    "TTSRequest",
+    "TTS_PROVIDER_REGISTRY",
+    "UnsupportedKhmerVoiceError",
+    "VERIFIED_EDGE_KHMER_VOICES",
+    "VERIFIED_GEMINI_KHMER_VOICES",
+    "build_tts_cache_key",
+    "create_tts_provider",
+    "register_tts_provider",
+    "resolve_tts_provider_id",
+    "verify_live_edge_khmer_voices",
+]

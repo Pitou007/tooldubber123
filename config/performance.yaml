@@ -1,0 +1,68 @@
+# Hakz Tool performance & pipeline defaults (Windows 10/11)
+transcription:
+  chunk_seconds: 600
+  overlap_seconds: 10.0
+  default_model: large-v3-turbo
+  compute_type: float16
+  batch_size: 4
+  beam_size: 1
+  cpu_threads: 4
+  model_workers: 1
+  vad_filter: true
+  word_timestamps: true
+  condition_on_previous_text: true
+  supported_models:
+    - large-v3-turbo
+    - large-v3
+    - medium
+    - small
+    - base
+    - tiny
+
+translation:
+  default_provider: gemini
+  chunk_chars: 500
+  max_chunk_chars: 800
+  concurrent_requests: 3
+  context_sentences: 2
+  batch_size: 15
+  max_retries: 3
+  retry_base_delay_seconds: 1.5
+  request_timeout_seconds: 90.0
+  rate_limit_rpm: 60
+  cache_enabled: true
+
+tts:
+  default_provider: edge_tts
+  max_workers: 2
+  concurrent_requests: 2
+  batch_size: 10
+  intermediate_format: wav
+  intermediate_sample_rate: 44100
+  intermediate_channels: 1
+  cache_enabled: true
+  max_speed_factor: 1.3
+  target_sample_rate: 44100
+  target_channels: 2
+
+rendering:
+  video_codec: h264_nvenc
+  fallback_video_codec: libx264
+  nvenc_preset: p4
+  nvenc_tune: hq
+  nvenc_rc: vbr
+  nvenc_cq: 23
+  audio_codec: aac
+  audio_bitrate: 192k
+  audio_sample_rate: 44100
+  crf: 20
+  preset: medium
+  rendering_workers: 1
+
+resources:
+  transcription_gpu_jobs: 1
+  rendering_jobs: 1
+  background_cpu_workers: 2
+  max_queued_jobs: 24
+  gpu_vram_reserve_mb: 512
+  ram_headroom_gb: 1.5

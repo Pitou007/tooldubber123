@@ -1,0 +1,94 @@
+# =========================
+# Secrets & Environment
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+secrets.json
+credentials.json
+serviceAccountKey.json
+config/local.*
+
+# =========================
+# Dependencies
+# =========================
+node_modules/
+vendor/
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# =========================
+# Build Outputs & Cache
+# =========================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.apk
+*.aab
+*.ipa
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Local Databases & Storage
+# =========================
+*.sqlite
+*.sqlite3
+*.db
+*.sql.bak
+storage/*.key
+bootstrap/cache/*.php
+
+# =========================
+# Testing & Coverage
+# =========================
+coverage/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# IDE & OS Files
+# =========================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# =========================
+# Hakz Tool Runtime, Logs & Release Builds
+# =========================
+logs/
+storage/
+release/
+installer/Output/
+installer/*.exe
+ffmpeg/
+hakz_config.json
+.hakz_config.json
+*.dpapi
+*.tmp
+pytest-cache-files-*/
